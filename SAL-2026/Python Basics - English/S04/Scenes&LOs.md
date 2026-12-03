@@ -2,15 +2,16 @@
 
 **Timing**
 
-- Core `.1` total — 2 hr 20 mins
-- `1.1` — 1 hr 5 mins
-- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- `1.1` — 1 hr 10 mins
+- `2.1` — 1 hr 20 mins (includes 5 mins break)
+- 70 + 80 = 150 mins
+- Core `.1` total — 2 hr 30 mins
 - Revision `1.2` — 5 mins
 - Revision `2.2` — 5 mins
 
 ## Scene 1.1 — Break and Continue (core teaching)
 
-Duration: 1 hr 5 mins
+Duration: 1 hr 10 mins
 
 - **LO1:** Understand the purpose of the break statement in exiting loops.
 - **LO2:** Demonstrate the use of the break statement within loops to control loop execution.
@@ -26,7 +27,7 @@ Quick revision of Scene 1.1, then in-class quiz.
 
 ## Scene 2.1 — Nested Loops (core teaching)
 
-Duration: 1 hr 15 mins (includes 5 mins break)
+Duration: 1 hr 20 mins (includes 5 mins break)
 
 - **LO1:** Understand the need for nested loops with real-life examples, such as an alarm clock.
 - **LO2:** Identify the syntax of nested loops and how outer and inner loops work together.

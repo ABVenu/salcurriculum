@@ -2,14 +2,15 @@
 
 **Timing**
 
-- Core `.1` total — 2 hr 20 mins
-- `1.1` — 1 hr 5 mins
-- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- `1.1` — 1 hr 10 mins
+- `2.1` — 1 hr 20 mins (includes 5 mins break)
+- 70 + 80 = 150 mins
+- Core `.1` total — 2 hr 30 mins
 - Revision `.2` — none
 
 ## Scene 1.1 — Patterns, strings, and list walks (core teaching)
 
-Duration: 1 hr 5 mins
+Duration: 1 hr 10 mins
 
 - **LO1:** Explain a problem-solving flow: read the input, plan the process, write the output, and dry-run the steps on paper.
 - **LO2:** Demonstrate star and number pattern printing using nested loops.
@@ -18,7 +19,7 @@ Duration: 1 hr 5 mins
 
 ## Scene 2.1 — Linear scans and first occurrence (core teaching)
 
-Duration: 1 hr 15 mins (includes 5 mins break)
+Duration: 1 hr 20 mins (includes 5 mins break)
 
 - **LO1:** Explain linear search as visiting items one by one until the first match, or until the list ends.
 - **LO2:** Demonstrate finding the first occurrence of a value in a list, and returning its index or a not-found result.

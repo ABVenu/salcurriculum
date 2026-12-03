@@ -2,15 +2,16 @@
 
 **Timing**
 
-- Core `.1` total — 2 hr 20 mins
-- `1.1` — 1 hr 5 mins
-- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- `1.1` — 1 hr 10 mins
+- `2.1` — 1 hr 20 mins (includes 5 mins break)
+- 70 + 80 = 150 mins
+- Core `.1` total — 2 hr 30 mins
 - Revision `1.2` — 5 mins
 - Revision `2.2` — 5 mins
 
 ## Scene 1.1 — Operators (core teaching)
 
-Duration: 1 hr 5 mins
+Duration: 1 hr 10 mins
 
 - **LO1:** Understand the purpose of operators in performing calculations in Python.
 - **LO2:** Identify arithmetic operators such as addition, subtraction, multiplication, division, floor division, modulus, and exponentiation.
@@ -26,7 +27,7 @@ Quick revision of Scene 1.1, then in-class quiz.
 
 ## Scene 2.1 — Conditional statements (core teaching)
 
-Duration: 1 hr 15 mins (includes 5 mins break)
+Duration: 1 hr 20 mins (includes 5 mins break)
 
 - **LO1:** Understand the need for conditional statements in making decisions inside a program.
 - **LO2:** Explain the use of `if`, `elif`, and `else` statements with real-life decision examples.

@@ -2,15 +2,16 @@
 
 **Timing**
 
-- Core `.1` total — 2 hr 20 mins
-- `1.1` — 1 hr 5 mins
-- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- `1.1` — 1 hr 10 mins
+- `2.1` — 1 hr 20 mins (includes 5 mins break)
+- 70 + 80 = 150 mins
+- Core `.1` total — 2 hr 30 mins
 - Revision `1.2` — 5 mins
 - Revision `2.2` — 5 mins
 
 ## Scene 1.1 — Defining and calling a function (core teaching)
 
-Duration: 1 hr 5 mins
+Duration: 1 hr 10 mins
 
 - **LO1:** Explain why a function is used to name one job and reuse it.
 - **LO2:** Demonstrate how to define a function with `def` and call it by its name.
@@ -25,7 +26,7 @@ Quick revision of Scene 1.1, then in-class quiz.
 
 ## Scene 2.1 — Inputs, defaults, and decisions (core teaching)
 
-Duration: 1 hr 15 mins (includes 5 mins break)
+Duration: 1 hr 20 mins (includes 5 mins break)
 
 - **LO1:** Explain how a function can take more than one value, including a default value.
 - **LO2:** Demonstrate a function call that uses a default parameter, and a call that overrides it.
