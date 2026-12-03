@@ -1,15 +1,34 @@
 # Session Title: Functions in Python
 
-## Part 1: Defining and calling a function
+**Core scenes (`.1` family):** total **2 hr 20 mins** (includes 5 mins break).  
+**Revision scenes (`.2` family):** **5 mins** each.
+
+## Scene 1.1 — Defining and calling a function (core teaching)
+
+Duration: 1 hr 5 mins
 
 - **LO1:** Explain why a function is used to name one job and reuse it.
 - **LO2:** Demonstrate how to define a function with `def` and call it by its name.
 - **LO3:** Explain the difference between a parameter and an argument.
 - **LO4:** Implement a function that sends a result back with `return`.
 
-## Part 2: Inputs, defaults, and decisions
+## Scene 1.2 — Revision
+
+Duration: 5 mins
+
+Quick revision of Scene 1.1, then in-class quiz.
+
+## Scene 2.1 — Inputs, defaults, and decisions (core teaching)
+
+Duration: 1 hr 15 mins (includes 5 mins break)
 
 - **LO1:** Explain how a function can take more than one value, including a default value.
 - **LO2:** Demonstrate a function call that uses a default parameter, and a call that overrides it.
 - **LO3:** Demonstrate how `if` and `else` inside a function choose a result.
 - **LO4:** Implement a function for a small problem, such as a bill total.
+
+## Scene 2.2 — Revision
+
+Duration: 5 mins
+
+Quick revision of Scene 2.1, then in-class quiz.
