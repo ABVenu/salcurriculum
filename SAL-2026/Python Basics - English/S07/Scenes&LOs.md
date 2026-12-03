@@ -1,7 +1,12 @@
 # Session Title: Functions in Python
 
-**Core scenes (`.1` family):** total **2 hr 20 mins** (includes 5 mins break).  
-**Revision scenes (`.2` family):** **5 mins** each.
+**Timing**
+
+- Core `.1` total — 2 hr 20 mins
+- `1.1` — 1 hr 5 mins
+- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- Revision `1.2` — 5 mins
+- Revision `2.2` — 5 mins
 
 ## Scene 1.1 — Defining and calling a function (core teaching)
 

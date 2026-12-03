@@ -1,7 +1,11 @@
 # Session Title: Problem Solving and Logic Building using Python
 
-**Core scenes (`.1` family):** total **2 hr 20 mins** (includes 5 mins break).  
-**Revision scenes (`.2` family):** none for this session.
+**Timing**
+
+- Core `.1` total — 2 hr 20 mins
+- `1.1` — 1 hr 5 mins
+- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- Revision `.2` — none
 
 ## Scene 1.1 — Patterns, strings, and list walks (core teaching)
 

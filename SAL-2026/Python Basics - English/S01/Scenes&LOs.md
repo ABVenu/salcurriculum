@@ -1,7 +1,14 @@
 # Session Title: Introduction to Programming, Python, Variables, and Data Types
 
-**Core scenes (`.1` family):** total **2 hr 20 mins** (includes 5 mins break).  
-**Revision scenes (`.2` family):** **5 mins** each.
+**Timing**
+
+- Core `.1` total — 2 hr 20 mins
+- `1.1` — 45 mins
+- `2.1` — 45 mins (includes 5 mins break)
+- `3.1` — 50 mins
+- Revision `1.2` — 5 mins
+- Revision `2.2` — 5 mins
+- Revision `3.2` — 5 mins
 
 ## Scene 1.1 — Introduction to programming language (core teaching)
 
