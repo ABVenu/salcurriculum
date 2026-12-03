@@ -2,16 +2,16 @@
 
 **Timing**
 
-- `1.1` — 1 hr 5 mins
-- `2.1` — 1 hr 15 mins (includes 5 mins break)
-- `1.2` — 5 mins
-- `2.2` — 5 mins
-- 65 + 75 + 5 + 5 = 150 mins
-- All including — 2 hr 30 mins
+- `1.1` — 1 hr 10 mins
+- `2.1` — 1 hr 20 mins (includes 5 mins break)
+- 70 + 80 = 150 mins
+- Total — 2 hr 30 mins
+- Revision `1.2` — 5 mins
+- Revision `2.2` — 5 mins
 
 ## Scene 1.1 — Lists (core teaching)
 
-Duration: 1 hr 5 mins
+Duration: 1 hr 10 mins
 
 - **LO1:** Explain why a list stores many values in order, including mixed data types.
 - **LO2:** Demonstrate how to access list items with indexing and negative indexing.
@@ -26,7 +26,7 @@ Quick revision of Scene 1.1, then in-class quiz.
 
 ## Scene 2.1 — Strings (core teaching)
 
-Duration: 1 hr 15 mins (includes 5 mins break)
+Duration: 1 hr 20 mins (includes 5 mins break)
 
 - **LO1:** Explain a string as an ordered sequence of characters that cannot be changed in place.
 - **LO2:** Demonstrate how to read a character by index and how to slice part of a string.
