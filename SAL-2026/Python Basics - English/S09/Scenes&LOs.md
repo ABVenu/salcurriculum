@@ -2,11 +2,12 @@
 
 **Timing**
 
+- Core (`.1`)
 - `1.1` — 1 hr 10 mins
 - `2.1` — 1 hr 20 mins (includes 5 mins break)
-- 70 + 80 = 150 mins
+- Revision (`.2`)
+- None
 - Total all including — 2 hr 30 mins
-- Revision `.2` — none
 
 ## Scene 1.1 — Patterns, strings, and list walks (core teaching)
 

@@ -2,16 +2,17 @@
 
 **Timing**
 
-- `1.1` — 1 hr 10 mins (includes 5 mins revision `1.2`)
-- `2.1` — 1 hr 20 mins (includes 5 mins break and 5 mins revision `2.2`)
-- 70 + 80 = 150 mins
+- Core (`.1`)
+- `1.1` — 1 hr 5 mins
+- `2.1` — 1 hr 15 mins (includes 5 mins break)
+- Revision (`.2`)
+- `1.2` — 5 mins
+- `2.2` — 5 mins
 - Total all including — 2 hr 30 mins
-- `1.2` — 5 mins (inside `1.1`)
-- `2.2` — 5 mins (inside `2.1`)
 
 ## Scene 1.1 — `*args` and `**kwargs` (core teaching)
 
-Duration: 1 hr 10 mins (includes 5 mins revision)
+Duration: 1 hr 5 mins
 
 - **LO1:** Explain why `*args` collects extra positional values passed into a function.
 - **LO2:** Demonstrate how to define and call a function that uses `*args`.
@@ -26,7 +27,7 @@ Quick revision of Scene 1.1, then in-class quiz.
 
 ## Scene 2.1 — Built-in functions for lists, strings, sets, tuples, and dictionaries (core teaching)
 
-Duration: 1 hr 20 mins (includes 5 mins break and 5 mins revision)
+Duration: 1 hr 15 mins (includes 5 mins break)
 
 - **LO1:** Explain a built-in function as a ready-made function Python provides for lists, strings, sets, tuples, and dictionaries.
 - **LO2:** Demonstrate list functions such as `insert()`, `extend()`, `pop()`, `remove()`, `sort()`, and `reverse()`, and string functions such as `upper()`, `lower()`, `strip()`, `replace()`, `split()`, and `join()`.
