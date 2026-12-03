@@ -1,45 +1,73 @@
 #### **Scene 1.1**
 
-1. **What does this code print?**
+1. **Why choose a set instead of a list?**  
+   a) A set keeps values in fixed left-to-right order forever  
+   b) A set stores each value only once and drops duplicates  
+   c) A set lets you read any item with an index such as `[0]`  
+   d) A set grows only with `append()` and never with `add()`  
+
+   **Answer:** b) A set stores each value only once and drops duplicates  
+
+   **Explanation:** A set is an unordered collection of unique values. Repeats are ignored. Sets do not support indexing like a list.
+
+2. **What is `len(tags)` after this code runs?**
 
    ```python
-   raw = [5, 7, 5, 9, 7]
-   unique_vals = set(raw)
-   print(len(unique_vals))
+   tags = {"math", "science", "math", "art"}
+   print(len(tags))
    ```
 
-   a) `5`  
-   b) `7`  
+   a) `4`  
+   b) `2`  
+   c) `3`  
+   d) `1`  
+
+   **Answer:** c) `3`  
+
+   **Explanation:** The second `"math"` is ignored. The set keeps three unique values: math, science, and art.
+
+3. **What is `len(ids)` after both `add()` calls?**
+
+   ```python
+   ids = {11, 12}
+   ids.add(13)
+   ids.add(12)
+   print(len(ids))
+   ```
+
+   a) `4`  
+   b) `3`  
    c) `2`  
-   d) `3`  
+   d) `13`  
 
-   **Answer:** d) `3`  
+   **Answer:** b) `3`  
 
-   **Explanation:** Converting the list to a set drops the duplicate `5` and `7`. The unique values are `5`, `7`, and `9`, so the length is `3`.
+   **Explanation:** `add(13)` inserts a new value, so the set grows to 3. `add(12)` does nothing extra because `12` is already present.
 
-2. **What is printed by this code?**
+4. **What best describes a tuple?**  
+   a) An unordered bag that automatically removes duplicate values  
+   b) A labelled lookup table where each key maps to one value  
+   c) A mutable row that grows when you call `append()`  
+   d) An ordered pack of values that stays fixed after creation  
+
+   **Answer:** d) An ordered pack of values that stays fixed after creation  
+
+   **Explanation:** A tuple is written with `()`. You can read items by index, but you cannot rewrite an item or use `append()` on it.
+
+5. **What does this code print?**
 
    ```python
-   directions = ["north", "south", "east"]
-   locked = tuple(directions)
-   print(locked[1])
+   coord = (3, 8, 15)
+   print(coord[0])
+   print(coord[-1])
+   print(len(coord))
    ```
 
-   a) `south`  
-   b) `north`  
-   c) `east`  
-   d) `directions`  
+   a) `3` then `15` then `3`  
+   b) `3` then `8` then `3`  
+   c) `8` then `15` then `3`  
+   d) `3` then `15` then `15`  
 
-   **Answer:** a) `south`  
+   **Answer:** a) `3` then `15` then `3`  
 
-   **Explanation:** `tuple()` locks the current list values into a tuple. Indexing still starts at `0`, so index `1` is `"south"`.
-
-3. **Which statement is correct?**  
-   a) Empty braces `{}` create an empty set, not a dictionary  
-   b) Writing `pack[0] = 9` is allowed on a tuple of three items  
-   c) `set()` is the correct way to start an empty set  
-   d) A set supports `pack[0]` the same way a list does  
-
-   **Answer:** c) `set()` is the correct way to start an empty set  
-
-   **Explanation:** `{}` creates an empty dictionary. Use `set()` for an empty set. Sets have no index, and tuples cannot be rewritten by index assignment.
+   **Explanation:** Index `0` is the first value `3`. Index `-1` is the last value `15`. `len()` counts the three items in the tuple.

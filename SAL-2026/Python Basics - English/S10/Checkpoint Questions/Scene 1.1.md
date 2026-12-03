@@ -1,31 +1,51 @@
 #### **Scene 1.1**
 
-1. **Face unlock on a phone is best classed as which kind of tool?**  
-   a) Labelling or recognising AI  
-   b) Traditional software that only adds numbers  
-   c) Generative AI that writes a new paragraph  
-   d) A prompt that names job, reader, and length  
+1. **What does artificial intelligence mean in this lesson?**  
+   a) Any app that only opens a fixed menu of buttons on a phone  
+   b) Software that does a judgement-like job, such as spotting spam or drafting a sentence  
+   c) A calculator that only adds two numbers and never stores text  
+   d) A hardware chip that must be replaced every year in a laptop  
 
-   **Answer:** a) Labelling or recognising AI  
+   **Answer:** b) Software that does a judgement-like job, such as spotting spam or drafting a sentence  
 
-   **Explanation:** Face unlock matches a face to a saved pattern. It recognises or labels. It does not draft new sentences.
+   **Explanation:** AI performs tasks that normally need human-like judgement, by learned patterns or designed decision steps. A calculator that only adds is not judging language.
 
-2. **A railway fare screen that applies a fixed price table is which kind of tool?**  
-   a) Generative AI  
-   b) Labelling AI  
-   c) Traditional software  
-   d) A large language model  
+2. **In the lesson table, what kind of behaviour is a spam filter?**  
+   a) It labels a mail as spam or not spam  
+   b) It writes a new essay about the mail  
+   c) It prints a railway fare from a fixed price table  
+   d) It unlocks a phone by generating a new password  
 
-   **Answer:** c) Traditional software  
+   **Answer:** a) It labels a mail as spam or not spam  
 
-   **Explanation:** The fare comes from a price table a person defined. The screen does not generate new wording or label a face.
+   **Explanation:** A spam filter returns a decision: spam or not spam. That is a label. A chatbot that writes a paragraph generates new text.
 
-3. **“This mail is spam” compared with a newly written paragraph means:**  
-   a) Both are guaranteed true because they use software  
-   b) The paragraph is a label and the spam line is generative  
-   c) Every app on a phone counts as generative AI  
-   d) A label is a decision; a generated paragraph is newly written text  
+3. **How does traditional software differ from generative software in this lesson?**  
+   a) Traditional software always writes a new paragraph; generative software only adds bills  
+   b) Traditional software guesses the next word; generative software never needs a human check  
+   c) Traditional software follows rules a person wrote; generative software produces new text  
+   d) Both always give the identical sentence for the same request  
 
-   **Answer:** d) A label is a decision; a generated paragraph is newly written text  
+   **Answer:** c) Traditional software follows rules a person wrote; generative software produces new text  
 
-   **Explanation:** Generative does not mean true. It means newly written in a form that fits the request. A spam line is still only a label.
+   **Explanation:** A UPI app checks a balance because a programmer wrote those steps. A chatbot can draft a leave message that was never stored as a fixed answer.
+
+4. **You ask “Is this review angry?” What does a labelling tool return?**  
+   a) A newly written polite paragraph  
+   b) Three freshly worded hostel rules  
+   c) A full essay about every review on the website  
+   d) A yes or no label  
+
+   **Answer:** d) A yes or no label  
+
+   **Explanation:** A classifier returns a label. Rewriting the review politely needs a generative tool that writes new wording.
+
+5. **Which tool is traditional software in the classify activity?**  
+   a) A chat tool that drafts a polite complaint from rough notes  
+   b) A calculator that only adds and subtracts  
+   c) A spam filter on email  
+   d) Face unlock on a phone  
+
+   **Answer:** b) A calculator that only adds and subtracts  
+
+   **Explanation:** The calculator follows a fixed arithmetic recipe. Spam filter and face unlock are labelling or recognising AI. The chat drafter is generative AI.

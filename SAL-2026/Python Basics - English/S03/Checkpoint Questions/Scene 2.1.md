@@ -1,54 +1,57 @@
 #### **Scene 2.1**
 
-1. **What is the output of this code?**
+1. **When is a `for` loop with `range()` usually the better choice?**  
+   a) When savings must grow each month until a balance goal is reached  
+   b) When the repeat count is known in advance  
+   c) When user input must pass a check before the loop can end  
+   d) When the `while` test might never become `False`  
+
+   **Answer:** b) When the repeat count is known in advance  
+
+   **Explanation:** **`for`** with `range()` is ideal for a fixed count. **`while`** fits problems where repetition depends on a condition changing over time.
+
+2. **What numbers does `range(1, 5)` generate?**  
+   a) `0, 1, 2, 3, 4`  
+   b) `1, 2, 3, 4, 5`  
+   c) `5, 4, 3, 2, 1`  
+   d) `1, 2, 3, 4`  
+
+   **Answer:** d) `1, 2, 3, 4`  
+
+   **Explanation:** `range(start, stop)` begins at `start` and stops **before** `stop`. So `range(1, 5)` includes 1 through 4, but not 5.
+
+3. **Which `range()` call counts down from 10 to 1?**  
+   a) `range(1, 10)`  
+   b) `range(10, 1)`  
+   c) `range(10, 0, -1)`  
+   d) `range(0, 10, -1)`  
+
+   **Answer:** c) `range(10, 0, -1)`  
+
+   **Explanation:** A **negative step** makes `range()` count backwards. `range(10, 0, -1)` gives 10, 9, 8, …, 1 and stops before 0.
+
+4. **How many times does the loop body run?**
 
    ```python
-   total = 0
-   for num in range(1, 6):
-       total = total + num
-   print(total)
-   ```
-
-   a) `10`  
-   b) `21`  
-   c) `15`  
-   d) `5`  
-
-   **Answer:** c) `15`  
-
-   **Explanation:** The loop adds 1 + 2 + 3 + 4 + 5. `range(1, 6)` includes 5 because it stops before 6. The accumulator `total` ends at **15**.
-
-2. **What is the last number printed by this code?**
-
-   ```python
-   for num in range(5, 51, 5):
+   for num in range(1, 4):
        print(num)
    ```
 
-   a) `50`  
-   b) `45`  
-   c) `5`  
-   d) `55`  
+   a) 4 times  
+   b) 3 times  
+   c) 5 times  
+   d) 1 time  
 
-   **Answer:** a) `50`  
+   **Answer:** b) 3 times  
 
-   **Explanation:** `range(5, 51, 5)` jumps by 5: 5, 10, 15, …, 50. It stops before 51, so **50** is the last value printed.
+   **Explanation:** `range(1, 4)` produces 1, 2, and 3 — three values. The number 4 is not included because `range()` stops before the stop value.
 
-3. **What is the output of this code?**
+5. **What numbers does `range(0, 10, 2)` generate?**  
+   a) `0, 1, 2, 3, 4, 5, 6, 7, 8, 9`  
+   b) `1, 3, 5, 7, 9`  
+   c) `0, 2, 4, 6, 8`  
+   d) `2, 4, 6, 8, 10`  
 
-   ```python
-   n = 4
-   result = 1
-   for i in range(1, n + 1):
-       result = result * i
-   print(result)
-   ```
+   **Answer:** c) `0, 2, 4, 6, 8`  
 
-   a) `10`  
-   b) `4`  
-   c) `120`  
-   d) `24`  
-
-   **Answer:** d) `24`  
-
-   **Explanation:** This calculates `4!` = 1 × 2 × 3 × 4 = **24**. `range(1, n + 1)` gives multipliers 1 through 4 when `n` is 4.
+   **Explanation:** The third argument in `range(start, stop, step)` is the **step**. Here it jumps by 2 from 0 up to (but not including) 10 — giving even numbers 0 through 8.

@@ -1,34 +1,51 @@
 #### **Scene 2.1**
 
-1. **What is the purpose of a comment in Python (lines starting with `#`)?**  
-   a) Python runs comments as instructions before other code  
-   b) Comments are notes for humans — Python ignores them  
-   c) Comments convert text into numbers automatically  
-   d) Comments must be written only at the end of a program  
+1. **Why is Python considered beginner-friendly for new programmers?**  
+   a) It uses complex symbols that only experts can read  
+   b) It has simple, readable syntax and can be run using online compilers without installing Python first  
+   c) It works only on supercomputers and not on normal laptops  
+   d) It does not allow storing text or numbers in a program  
 
-   **Answer:** b) Comments are notes for humans — Python ignores them  
+   **Answer:** b) It has simple, readable syntax and can be run using online compilers without installing Python first  
 
-   **Explanation:** A comment explains code to the reader; Python skips any line or text after `#` on that line.
+   **Explanation:** Beginners can start with tools like OneCompiler online; installing Python locally on your computer comes in a later session.
 
-2. **What is stored in `balance` after these two lines run?**  
-   `balance = 1000`  
-   `balance = balance - 250`  
+2. **What is the correct way to run a Python program in OneCompiler?**  
+   a) Type code in the editor and click the Run button  
+   b) Save the file as a Word document and email it to the computer  
+   c) Speak the code aloud into the microphone  
+   d) Draw the program on paper and scan it  
 
-   a) `1000`  
-   b) `750`  
-   c) `1250`  
-   d) An error because a variable cannot change  
+   **Answer:** a) Type code in the editor and click the Run button  
 
-   **Answer:** b) `750`  
+   **Explanation:** You write Python in the editor panel, then click Run — the interpreter executes your code and shows output below.
 
-   **Explanation:** Variables can be updated — the old value `1000` is replaced with `750` after subtracting `250`.
+3. **What is a variable in Python?**  
+   a) A keyboard key used only for printing text  
+   b) A named container that stores a value in memory  
+   c) A type of error message shown when code fails  
+   d) A comment line starting with the # symbol  
 
-3. **In the kirana bill example, what will `print(total_bill)` show when sugar costs ₹84 and oil costs ₹120?**  
-   a) `84`  
-   b) `120`  
-   c) `204`  
-   d) `sugar_cost + oil_cost`  
+   **Answer:** b) A named container that stores a value in memory  
 
-   **Answer:** c) `204`  
+   **Explanation:** A variable is like a labelled box — you give it a name and store a value inside that you can use or change later.
 
-   **Explanation:** `total_bill` stores `sugar_cost + oil_cost` (84 + 120), and `print()` displays that numeric result on screen.
+4. **Which line correctly creates a variable and assigns a value in Python?**  
+   a) `age == 21`  
+   b) `21 = age`  
+   c) `age = 21`  
+   d) `age : 21`  
+
+   **Answer:** c) `age = 21`  
+
+   **Explanation:** The `=` sign assigns the value on the right to the variable name on the left — `age` now holds `21`.
+
+5. **Which of the following is a valid Python variable name?**  
+   a) `student_marks`  
+   b) `1score`  
+   c) `my name`  
+   d) `if`  
+
+   **Answer:** a) `student_marks`  
+
+   **Explanation:** Valid names use letters, numbers, and underscores (not starting with a number), avoid spaces, and must not use reserved words like `if`.

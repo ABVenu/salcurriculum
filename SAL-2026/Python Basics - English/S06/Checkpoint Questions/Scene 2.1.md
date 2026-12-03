@@ -1,56 +1,65 @@
 #### **Scene 2.1**
 
-1. **What does this code print?**
+1. **What best describes a dictionary?**  
+   a) An unordered bag that stores only unique numbers  
+   b) A locked ordered pack that cannot change after creation  
+   c) A collection of key–value pairs looked up by the key  
+   d) A row of characters joined with the `+` operator  
+
+   **Answer:** c) A collection of key–value pairs looked up by the key  
+
+   **Explanation:** A dictionary stores labelled pairs. You read a value with `dictionary[key]`, not with a seat-number style index like `0` or `1`.
+
+2. **What happens if the same key is written twice when creating a dictionary?**  
+   a) Python keeps both values under that key at the same time  
+   b) The latest value for that key wins, and length counts one pair  
+   c) Python raises `KeyError` and refuses to create the dictionary  
+   d) The first value stays forever and the second value is ignored  
+
+   **Answer:** b) The latest value for that key wins, and length counts one pair  
+
+   **Explanation:** Keys must be unique. If a key repeats during creation, the later value replaces the earlier one, so only one pair remains for that key.
+
+3. **What does this code print?**
 
    ```python
-   profile = {"name": "Isha", "city": "Jaipur", "marks": 91}
-   profile["city"] = "Indore"
-   print(profile["city"])
-   print(len(profile))
+   info = {"brand": "Nova", "year": 2024, "active": True}
+   print(info["brand"])
+   print(len(info))
    ```
 
-   a) `Jaipur` then `3`  
-   b) `Indore` then `4`  
-   c) `city` then `3`  
-   d) `Indore` then `3`  
+   a) `Nova` then `3`  
+   b) `brand` then `3`  
+   c) `Nova` then `2024`  
+   d) `True` then `3`  
 
-   **Answer:** d) `Indore` then `3`  
+   **Answer:** a) `Nova` then `3`  
 
-   **Explanation:** Updating an existing key replaces its value. The city becomes `Indore`, and the pair count stays `3` because no new key was added.
+   **Explanation:** `info["brand"]` reads the value stored under the key `"brand"`. `len()` counts pairs, so the length is `3`.
 
-2. **How many lines does this loop print?**
+4. **After this code runs, what are `note["price"]` and `len(note)`?**
 
    ```python
-   bag = {"x": 1, "y": 2, "z": 3}
-   for key in bag:
-       print(key, bag[key])
+   note = {"item": "ink", "price": 30}
+   note["price"] = 35
+   note["stock"] = 12
    ```
 
-   a) 3 lines, because the loop visits each key once  
-   b) 6 lines, because keys and values print on separate lines  
-   c) 2 lines, because `len(bag)` counts only unique numbers  
-   d) 1 line, because only the first key is visited  
+   a) `30` and `2`  
+   b) `35` and `2`  
+   c) `12` and `3`  
+   d) `35` and `3`  
 
-   **Answer:** a) 3 lines, because the loop visits each key once  
+   **Answer:** d) `35` and `3`  
 
-   **Explanation:** The dictionary has three pairs. Each round of the loop prints one key with its value, so three lines are printed.
+   **Explanation:** Assigning to an existing key replaces the value, so price becomes `35`. Assigning to a new key `"stock"` adds a pair, so `len(note)` becomes `3`.
 
-3. **What is true about `len(report)` in this code?**
+5. **How do you visit every pair in a dictionary with a loop?**  
+   a) Loop the keys, then read each value with `dictionary[key]`  
+   b) Use `dictionary[0]`, then `dictionary[1]`, in a fixed index order  
+   c) Call `append()` on each key before printing the matching value  
+   d) Convert the dictionary to a set first, then print each index  
 
-   ```python
-   report = {
-       "student": "Omar",
-       "topics": ["lists", "sets", "maps"],
-   }
-   print(len(report))
-   print(len(report["topics"]))
-   ```
+   **Answer:** a) Loop the keys, then read each value with `dictionary[key]`  
 
-   a) Both prints show `5` because all items are counted together  
-   b) The first print is `2` and the second print is `3`  
-   c) The first print is `3` and the second print is `2`  
-   d) Both prints show `2` because only keys are counted  
-
-   **Answer:** b) The first print is `2` and the second print is `3`  
-
-   **Explanation:** `len(report)` counts dictionary pairs (`2`). `len(report["topics"])` counts items inside the stored list (`3`).
+   **Explanation:** `for key in dictionary` gives each key. Use `dictionary[key]` to read the value for that key. Dictionaries are not read by numeric seat indexes.

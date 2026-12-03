@@ -1,31 +1,51 @@
 #### **Scene 2.1**
 
-1. **The weak prompt in the databases activity is `Tell me about databases.` Which rewrite matches the lesson?**  
-   a) `Explain what a database is in four short lines for a beginner who has not studied computers.`  
-   b) `Databases in general, with any extra history you can add.`  
-   c) `Write something long about computers and related tools.`  
-   d) `Fix this database text and invent extra facts if needed.`  
+1. **What is a large language model (LLM) in this lesson?**  
+   a) A live copy of every website at this minute  
+   b) A generative text model that continues and reshapes language from what you type  
+   c) A classmate who already knows your college timetable  
+   d) A guaranteed source of every fare and law  
 
-   **Answer:** a) `Explain what a database is in four short lines for a beginner who has not studied computers.`  
+   **Answer:** b) A generative text model that continues and reshapes language from what you type  
 
-   **Explanation:** That version names the job (explain a database), the reader (a beginner), and the length (four short lines).
+   **Explanation:** An LLM is trained on a very large amount of text so it can draft a reply. The chat box is the shop window; the LLM is the engine that writes.
 
-2. **Reply A invents a gold medal and a principal’s approval. Reply B uses only Kabir, fever, and Monday. What should you do?**  
-   a) Keep Reply A because extra awards sound more official  
-   b) Keep both replies without reading them  
-   c) Use Reply A only if the temperature was high  
-   d) Keep Reply B, and delete unsupported claims from Reply A  
+2. **In the next-word table, after the text “The shop is”, which next piece is likely?**  
+   a) photosynthesis  
+   b) calculator  
+   c) open  
+   d) banana  
 
-   **Answer:** d) Keep Reply B, and delete unsupported claims from Reply A  
+   **Answer:** c) open  
 
-   **Explanation:** The lesson says keep the reply that uses only given facts. Delete a gold medal or approval that was not in the prompt.
+   **Explanation:** The lesson lists `open` / `closed` as likely next pieces after “The shop is”. `photosynthesis` is the unlikely example.
 
-3. **In the basic picture of this lesson, how does an LLM build a reply?**  
-   a) It always opens a live library of every website  
-   b) It stores one fixed leave message for every student  
-   c) It predicts the next piece of text, then another, until the reply is long enough  
-   d) It returns only a yes-or-no spam label  
+3. **What is a prompt?**  
+   a) The text you submit to start or steer the model’s reply  
+   b) The paragraph the model returns after it finishes  
+   c) A password used to unlock a laptop  
+   d) A token that always means one dictionary word  
 
-   **Answer:** c) It predicts the next piece of text, then another, until the reply is long enough  
+   **Answer:** a) The text you submit to start or steer the model’s reply  
 
-   **Explanation:** Next-word prediction is the basic move. Likely is not the same as true today. You still check the reply.
+   **Explanation:** Typing “Explain a primary key in three short lines for a beginner” is a prompt. The paragraph that comes back is the reply, not the prompt.
+
+4. **A clearer prompt in this lesson usually names which three things?**  
+   a) Token, temperature, and hallucination  
+   b) Calculator, UPI app, and spam filter  
+   c) Traditional software, labelling AI, and generative AI  
+   d) The job, the reader, and the length  
+
+   **Answer:** d) The job, the reader, and the length  
+
+   **Explanation:** “Explain AI in five short lines for a beginner” names length and reader. Weak prompts such as “Tell me about AI” leave those out.
+
+5. **Which prompt is the clearer leave-message prompt from the lesson?**  
+   a) `Write something about leave for anyone who is unwell this week.`  
+   b) `Write a polite two-line leave message for a student named Kabir who has fever on Monday. Do not invent extra awards or approvals.`  
+   c) `Tell me about AI and also mention leave if you want to.`  
+   d) `Fix this leave text however you like and add extra awards.`  
+
+   **Answer:** b) `Write a polite two-line leave message for a student named Kabir who has fever on Monday. Do not invent extra awards or approvals.`  
+
+   **Explanation:** The clearer prompt names the job, the person, the reason, the day, and the length. `Write a leave message.` is the vague version.

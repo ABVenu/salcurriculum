@@ -1,53 +1,72 @@
 #### **Scene 2.1**
 
-1. **What is printed by this code?**
+1. **What best describes a string in Python?**  
+   a) An ordered sequence of characters that cannot be edited in place  
+   b) A numbered row of values that grows with `append()`  
+   c) An unordered bag that keeps only unique whole words  
+   d) A pair of labels that map each key to one stored value  
+
+   **Answer:** a) An ordered sequence of characters that cannot be edited in place  
+
+   **Explanation:** A string is text in quotes. Every character has an index, but you cannot replace one character inside the existing string. To change text, you build a new string.
+
+2. **What is printed by this code?**
 
    ```python
-   first = "Hi"
-   second = "Team"
-   msg = first + " " + second
-   print(msg)
-   print(len(msg))
+   text = "ORANGE"
+   print(text[0])
+   print(text[-1])
+   print(len(text))
    ```
 
-   a) `HiTeam` then `6`  
-   b) `Hi Team` then `7`  
-   c) `Hi Team` then `6`  
-   d) `Hi  Team` then `8`  
+   a) `O` then `A` then `5`  
+   b) `R` then `E` then `6`  
+   c) `O` then `G` then `6`  
+   d) `O` then `E` then `6`  
 
-   **Answer:** b) `Hi Team` then `7`  
+   **Answer:** d) `O` then `E` then `6`  
 
-   **Explanation:** `"Hi"` has 2 characters, the space has 1, and `"Team"` has 4. The joined string is `Hi Team` with length `7`.
+   **Explanation:** Index `0` is the first character `O`. Index `-1` is the last character `E`. `len()` counts all six characters.
 
-2. **What does this code print?**
+3. **What does this code print?**
 
    ```python
-   code = "PLANET"
-   print(code[1:4])
-   print(code[::-1])
+   word = "CLOUD"
+   for i in range(0, len(word), 2):
+       print(word[i])
    ```
 
-   a) `PLA` then `TENALP`  
-   b) `LAN` then `PLANET`  
-   c) `LANE` then `TENALP`  
-   d) `LAN` then `TENALP`  
+   a) `C L O U D`  
+   b) `C O D`  
+   c) `L U`  
+   d) `C L O`  
 
-   **Answer:** d) `LAN` then `TENALP`  
+   **Answer:** b) `C O D`  
 
-   **Explanation:** Slice `[1:4]` keeps indexes `1`, `2`, and `3` → `LAN`. Step `-1` builds a new reversed string: `TENALP`.
+   **Explanation:** `range(0, len(word), 2)` visits only even indexes: `0`, `2`, and `4`. Those characters are `C`, `O`, and `D`.
 
-3. **Why does this line fail if it is uncommented?**
+4. **Which line correctly joins two words with a space between them?**  
+   a) `msg = "Hi" , "Team"`  
+   b) `msg = "Hi" & " " & "Team"`  
+   c) `msg = "Hi" + " " + "Team"`  
+   d) `msg = "Hi".append("Team")`  
+
+   **Answer:** c) `msg = "Hi" + " " + "Team"`  
+
+   **Explanation:** The `+` operator concatenates strings into a new string. A space must be joined on purpose, or the words stick together.
+
+5. **What is the output of this slice?**
 
    ```python
-   title = "draft"
-   # title[0] = "D"
+   label = "Notebook"
+   print(label[0:4])
    ```
 
-   a) Index `0` is never allowed on a string of length 5  
-   b) `title[0]` can be read only after calling `len(title)` first  
-   c) A string cannot be changed by assigning to one character index  
-   d) The letter `"D"` must be stored in a list before it is used  
+   a) `Note`  
+   b) `Note b`  
+   c) `Noteb`  
+   d) `book`  
 
-   **Answer:** c) A string cannot be changed by assigning to one character index  
+   **Answer:** a) `Note`  
 
-   **Explanation:** Strings are immutable. Replacing one character in place raises `TypeError`. Build a new string with concatenation and slicing instead.
+   **Explanation:** In a slice, `start` is included and `stop` is excluded. Indexes `0` to `3` spell `Note`.

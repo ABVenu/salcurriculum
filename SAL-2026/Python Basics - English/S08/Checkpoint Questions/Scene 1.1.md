@@ -1,53 +1,81 @@
 #### **Scene 1.1**
 
-1. **What is printed by this code?**
+1. **What does `*args` collect inside a function?**  
+   a) Extra named values into a dictionary  
+   b) Extra positional values into a tuple  
+   c) Only the first argument, as a string  
+   d) Keys of a dictionary created outside the function  
+
+   **Answer:** b) Extra positional values into a tuple  
+
+   **Explanation:** The `*` packs leftover values that arrived by position, without names, into a tuple. You can loop over that tuple like any other tuple.
+
+2. **What is printed by this code?**
 
    ```python
-   def describe(tag, *args, **kwargs):
-       print(tag)
-       print(args)
-       print(kwargs.get("item"))
-
-   describe("order", 2, 3, item="tea", price=30)
-   ```
-
-   a) `order` then `(2, 3)` then `tea`  
-   b) `order` then `(2, 3)` then `30`  
-   c) `2` then `order` then `tea`  
-   d) `order` then `{2, 3}` then `tea`  
-
-   **Answer:** a) `order` then `(2, 3)` then `tea`  
-
-   **Explanation:** `tag` is `"order"`. Positional extras `2` and `3` land in `args` as a tuple. Named extras go to `kwargs`, so `item` is `"tea"`.
-
-2. **What does this code print?**
-
-   ```python
-   def pack_summary(*args, **kwargs):
+   def total_marks(*args):
        total = 0
-       for value in args:
-           total = total + value
-       print(total)
-       print(kwargs.get("city"))
+       for mark in args:
+           total = total + mark
+       return total
 
-   pack_summary(10, 20, 5, city="Pune", note="paid")
+   print(total_marks(70, 80))
+   print(total_marks(70, 80, 90, 60))
    ```
 
-   a) `35` then `paid`  
-   b) `10` then `Pune`  
-   c) `3` then `Pune`  
-   d) `35` then `Pune`  
+   a) `150` then `300`  
+   b) `(70, 80)` then `(70, 80, 90, 60)`  
+   c) `70` then `60`  
+   d) `150` then `70`  
 
-   **Answer:** d) `35` then `Pune`  
+   **Answer:** a) `150` then `300`  
 
-   **Explanation:** Positional values `10`, `20`, and `5` add to `35`. Named `city="Pune"` is read with `get("city")`.
+   **Explanation:** First call packs `(70, 80)` and totals `150`. Second call packs four marks and totals `300`.
 
-3. **Which `def` line uses the correct order for a required name, extra positional values, and extra named values?**  
-   a) `def describe(**kwargs, *args, tag):`  
-   b) `def describe(*args, tag, **kwargs):`  
-   c) `def describe(tag, *args, **kwargs):`  
-   d) `def describe(tag, **kwargs, *args):`  
+3. **What is printed by this code?**
 
-   **Answer:** c) `def describe(tag, *args, **kwargs):`  
+   ```python
+   def report(title, *scores):
+       print(title)
+       print(len(scores))
 
-   **Explanation:** Put the required parameter first, then `*args`, then `**kwargs`. That matches the lesson order: normal parameters, positional extras, named extras.
+   report("Unit Test", 88, 76, 91)
+   ```
+
+   a) `Unit Test` then `88`  
+   b) `88` then `3`  
+   c) `Unit Test` then `3`  
+   d) `title` then `3`  
+
+   **Answer:** c) `Unit Test` then `3`  
+
+   **Explanation:** `"Unit Test"` binds to `title`. The three scores land in `scores` as a tuple of length `3`.
+
+4. **What does `**kwargs` collect inside a function?**  
+   a) Extra positional numbers into a list  
+   b) Only values that were passed without names  
+   c) A locked tuple that cannot be read by key  
+   d) Extra named values into a dictionary  
+
+   **Answer:** d) Extra named values into a dictionary  
+
+   **Explanation:** Double-star kwargs is a labelled bag. Each name in the call becomes a key, and each value sits under that key.
+
+5. **What is printed by this code?**
+
+   ```python
+   def show_student(**kwargs):
+       print(kwargs.get("city"))
+       print(len(kwargs))
+
+   show_student(name="Meera", city="Mumbai", marks=88)
+   ```
+
+   a) `Meera` then `3`  
+   b) `Mumbai` then `3`  
+   c) `city` then `88`  
+   d) `Mumbai` then `1`  
+
+   **Answer:** b) `Mumbai` then `3`  
+
+   **Explanation:** `kwargs` is `{"name": "Meera", "city": "Mumbai", "marks": 88}`. `get("city")` is `Mumbai`, and there are three keys.

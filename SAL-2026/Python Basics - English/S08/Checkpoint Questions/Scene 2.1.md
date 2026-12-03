@@ -1,58 +1,82 @@
 #### **Scene 2.1**
 
-1. **After this code runs, which values are in `a.intersection(b)`?**
+1. **What is a built-in function or method in this lesson?**  
+   a) A recipe you must write with `def` before every list sort  
+   b) A ready-made tool Python already provides for a type such as a list or a string  
+   c) A parameter that collects extra named arguments  
+   d) A loop that can run only on dictionaries  
+
+   **Answer:** b) A ready-made tool Python already provides for a type such as a list or a string  
+
+   **Explanation:** You call a name Python already ships, such as `sort()` or `strip()`, instead of inventing the same loop again.
+
+2. **What is printed by this code?**
 
    ```python
-   a = {1, 2, 3, 4}
-   b = {3, 4, 5}
-   a.remove(1)
+   items = ["tea", "samosa"]
+   items.insert(1, "coffee")
+   print(items)
    ```
 
-   a) `3` and `4` only  
-   b) `1`, `2`, `3`, `4`, and `5`  
-   c) `2` only  
-   d) `1` and `5` only  
+   a) `['tea', 'samosa', 'coffee']`  
+   b) `['coffee', 'tea', 'samosa']`  
+   c) `['tea', 'coffee', 'samosa']`  
+   d) `['tea', 'samosa']`  
 
-   **Answer:** a) `3` and `4` only  
+   **Answer:** c) `['tea', 'coffee', 'samosa']`  
 
-   **Explanation:** After `remove(1)`, set `a` is `{2, 3, 4}`. Intersection keeps values that sit in both `a` and `b`: `3` and `4`.
+   **Explanation:** `insert(1, "coffee")` places coffee at index `1` and shifts `samosa` to the right.
 
-2. **What does this code print?**
+3. **What does this code print?**
 
    ```python
-   student = {"name": "Meera", "city": "Mumbai", "marks": 88}
-   print(student.get("city"))
-   print(student.get("email", "not shared"))
+   numbers = [3, 1, 4, 2]
+   numbers.sort()
+   print(numbers)
+   numbers.reverse()
+   print(numbers)
    ```
 
-   a) `Mumbai` then `email`  
-   b) `city` then `not shared`  
-   c) `Mumbai` then `not shared`  
-   d) `KeyError` then `not shared`  
+   a) `[1, 2, 3, 4]` then `[4, 3, 2, 1]`  
+   b) `[3, 1, 4, 2]` then `[2, 4, 1, 3]`  
+   c) `None` then `[1, 2, 3, 4]`  
+   d) `[1, 2, 3, 4]` then `[1, 2, 3, 4]`  
 
-   **Answer:** c) `Mumbai` then `not shared`  
+   **Answer:** a) `[1, 2, 3, 4]` then `[4, 3, 2, 1]`  
 
-   **Explanation:** `get("city")` reads the stored city. `get("email", "not shared")` returns the default because `email` is missing. That is safer than `student["email"]`.
+   **Explanation:** `sort()` changes the list in place to ascending order. `reverse()` then flips that same list.
 
-3. **What is printed by this code?**
+4. **What is printed by this code?**
 
    ```python
-   bag = ["idli", "dosa"]
-   bag.extend(["tea"])
-   bag.sort()
-   text = "  paid  ".strip().upper()
-   card = {"item": bag[0], "status": text}
-   card.update({"count": len(bag)})
-   print(card.get("item"))
-   print(card.get("status"))
-   print(card.get("count"))
+   line = "good morning mumbai"
+   parts = line.split(" ")
+   print(parts)
+   print("-".join(parts))
    ```
 
-   a) `idli` then `paid` then `2`  
-   b) `dosa` then `PAID` then `2`  
-   c) `tea` then `PAID` then `3`  
-   d) `dosa` then `PAID` then `3`  
+   a) `good-morning-mumbai` then `['good', 'morning', 'mumbai']`  
+   b) `['good morning mumbai']` then `good morning mumbai`  
+   c) `['good', 'morning']` then `good-morning`  
+   d) `['good', 'morning', 'mumbai']` then `good-morning-mumbai`  
 
-   **Answer:** d) `dosa` then `PAID` then `3`  
+   **Answer:** d) `['good', 'morning', 'mumbai']` then `good-morning-mumbai`  
 
-   **Explanation:** After `extend` and `sort()`, the list is `['dosa', 'idli', 'tea']`. `bag[0]` is `dosa`. Strip and upper make `PAID`. `len(bag)` is `3`.
+   **Explanation:** `split(" ")` turns the sentence into a list of words. `join` builds one new string with `-` between the pieces.
+
+5. **What does this code print?**
+
+   ```python
+   days = ("Mon", "Tue", "Wed", "Tue")
+   print(days.count("Tue"))
+   print(days.index("Wed"))
+   ```
+
+   a) `1` then `2`  
+   b) `2` then `2`  
+   c) `2` then `3`  
+   d) `4` then `Wed`  
+
+   **Answer:** b) `2` then `2`  
+
+   **Explanation:** `"Tue"` appears twice, so `count` is `2`. `index("Wed")` returns the first position of `"Wed"`, which is `2`.

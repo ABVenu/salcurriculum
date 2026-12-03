@@ -1,47 +1,90 @@
 #### **Scene 2.1**
 
-1. **What is the output of this code?**
+1. **When is a nested loop the better choice?**  
+   a) When a program must store two different data types in one variable  
+   b) When each outer-loop value needs a complete inner-loop full cycle  
+   c) When a single loop condition is already enough to end the process  
+   d) When the program should print only one line and then finish early  
 
+   **Answer:** b) When each outer-loop value needs a complete inner-loop full cycle  
+
+   **Explanation:** Nested loops handle two levels of repetition: for every outer value, the inner loop runs completely. A single condition, one print, or one variable type does not by itself require nesting.
+
+2. **Which code correctly nests an inner `for` loop inside an outer `for` loop?**
+
+   a)
    ```python
    for i in range(1, 3):
-       for j in range(1, 5):
-           if j == 3:
-               break
+   for j in range(1, 4):
+       print(i, j)
+   ```
+
+   b)
+   ```python
+   for i in range(1, 3):
+       print(i)
+   for j in range(1, 4):
+       print(j)
+   ```
+
+   c)
+   ```python
+   for i in range(1, 3):
+       for j in range(1, 4):
            print(i, j)
    ```
 
-   a) `(1, 1) (1, 2) (1, 3) (1, 4)`  
-   b) `(1, 1) (1, 2) (2, 1) (2, 2)`  
-   c) `(1, 1) (1, 2) (1, 3) (2, 1)`  
-   d) `(1, 1) (2, 1) (3, 1) (4, 1)`  
-
-   **Answer:** b) `(1, 1) (1, 2) (2, 1) (2, 2)`  
-
-   **Explanation:** For each outer value, the inner loop prints when `j` is 1 and 2. At `j == 3`, `break` exits only the inner loop, so the outer loop still continues with `i = 2`.
-
-2. **How many lines does this code print?**
-
+   d)
    ```python
-   for x in range(1, 4):
-       for y in range(1, x + 1):
-           print(x, y)
+   for i in range(1, 3):
+       print(i)
+       j = range(1, 4)
    ```
 
-   a) 6 lines, since the inner loop runs 1, then 2, then 3 times  
-   b) 9 lines, since both loops always run exactly three times  
-   c) 4 lines, since `x + 1` is written as the inner stop value  
-   d) 3 lines, since each outer value prints only one inner value  
+   **Answer:** c) The version where the second `for` is indented under the first `for`  
 
-   **Answer:** a) 6 lines, since the inner loop runs 1, then 2, then 3 times  
+   **Explanation:** Nesting depends on indentation. The inner `for` must sit inside the outer loop body, and its own body must be indented one level deeper. Separate loops or assigning `range()` to a variable are not nested loops.
 
-   **Explanation:** When `x` is 1, 2, and 3, the inner loop runs 1, 2, and 3 times. Total lines = 1 + 2 + 3 = 6. The inner stop depends on the current outer value.
+3. **What pairs are printed by this code?**
 
-3. **What happens if `break` is used inside the inner loop of a nested pair of loops?**  
-   a) Both the inner loop and the outer loop stop at the same time  
-   b) Only the outer loop stops, while the inner loop keeps running  
-   c) Only the inner loop stops, while the outer loop may continue  
-   d) The whole program ends, and no later code can run at all  
+   ```python
+   for i in range(1, 3):
+       for j in range(0, 5, 2):
+           print(i, j)
+   ```
 
-   **Answer:** c) Only the inner loop stops, while the outer loop may continue  
+   a) `(1, 0) (1, 2) (1, 4) (2, 0) (2, 2) (2, 4)`  
+   b) `(1, 0) (1, 2) (1, 4) (2, 0) (2, 2) (2, 5)`  
+   c) `(1, 0) (1, 2) (1, 3) (2, 0) (2, 2) (2, 4)`  
+   d) `(1, 1) (1, 2) (1, 4) (2, 0) (2, 2) (2, 4)`  
 
-   **Explanation:** `break` and `continue` affect only the loop that directly contains them. In nested loops, an inner `break` leaves the inner loop, but the outer loop still moves to its next value unless separate logic stops it too.
+   **Answer:** a) `(1, 0) (1, 2) (1, 4) (2, 0) (2, 2) (2, 4)`  
+
+   **Explanation:** Outer `range(1, 3)` gives 1 and 2. For each outer value, inner `range(0, 5, 2)` gives 0, 2, and 4 because the stop value 5 is excluded.
+
+4. **How many times does `print(i, j)` run?**
+
+   ```python
+   for i in range(1, 4):
+       for j in range(1, 3):
+           print(i, j)
+   ```
+
+   a) 5 times, from adding the two stop values together  
+   b) 9 times, from including both stop values in each range  
+   c) 4 times, from using only the larger range for the count  
+   d) 6 times, from 3 outer rounds each with 2 inner rounds  
+
+   **Answer:** d) 6 times, from 3 outer rounds each with 2 inner rounds  
+
+   **Explanation:** `range(1, 4)` has 3 values and `range(1, 3)` has 2 values. Total prints = 3 × 2 = 6.
+
+5. **In nested loops that use `range(start, stop, step)`, what is true?**  
+   a) Only the outer loop may use a step; the inner loop must step by 1  
+   b) Outer and inner loops can each choose their own start, stop, step  
+   c) Changing the inner step also forces the outer step to match it  
+   d) A step works only when both loops use the exact same stop value  
+
+   **Answer:** b) Outer and inner loops can each choose their own start, stop, step  
+
+   **Explanation:** Each nesting level has independent control. Different starts, stops, and steps at each level create useful two-level patterns without rewriting the other loop.

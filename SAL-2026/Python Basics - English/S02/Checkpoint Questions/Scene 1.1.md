@@ -1,31 +1,51 @@
 #### **Scene 1.1**
 
-1. **What is the value of `10 + 2 * 3` in Python?**  
-   a) `36`  
-   b) `16`  
-   c) `20`  
-   d) `30`  
+1. **What is an operator in Python?**  
+   a) A variable name used to store text values  
+   b) A special symbol that performs an operation on one or more values (operands)  
+   c) A comment line starting with the `#` symbol  
+   d) A function that displays output on the screen  
 
-   **Answer:** b) `16`  
+   **Answer:** b) A special symbol that performs an operation on one or more values (operands)  
 
-   **Explanation:** Python follows operator precedence — multiplication (`*`) runs before addition (`+`), so `2 * 3 = 6` first, then `10 + 6 = 16`.
+   **Explanation:** Operators are symbols like `+`, `*`, and `/` that tell Python to calculate, compare, or combine values — turning stored data into useful results.
 
-2. **What is the value of `(10 + 2) * 3` in Python?**  
-   a) `16`  
-   b) `26`  
-   c) `36`  
-   d) `6`  
+2. **What is the result of `17 // 5` in Python?**  
+   a) `3.4`  
+   b) `3`  
+   c) `2`  
+   d) `12`  
 
-   **Answer:** c) `36`  
+   **Answer:** b) `3`  
 
-   **Explanation:** Parentheses `()` force the addition inside brackets to run first — `10 + 2 = 12`, then `12 * 3 = 36`.
+   **Explanation:** Floor division (`//`) divides two numbers and keeps only the whole-number quotient — 5 fits into 17 exactly three times, so the answer is `3`.
 
-3. **A student scored 42 in Physics, 38 in Chemistry, and 45 in Biology. What is the total marks?**  
-   a) `115`  
-   b) `120`  
-   c) `125`  
-   d) `41.66`  
+3. **What is the result of `17 % 5` in Python?**  
+   a) `3`  
+   b) `3.4`  
+   c) `2`  
+   d) `0`  
 
-   **Answer:** c) `125`  
+   **Answer:** c) `2`  
 
-   **Explanation:** Add all three subject marks using the `+` operator — `42 + 38 + 45 = 125`. The average (`125 / 3`) would be a separate calculation using division.
+   **Explanation:** The modulus operator (`%`) gives the remainder after division — 17 ÷ 5 leaves a remainder of `2`.
+
+4. **What is the result of `5 ** 2` in Python?**  
+   a) `10`  
+   b) `25`  
+   c) `7`  
+   d) `52`  
+
+   **Answer:** b) `25`  
+
+   **Explanation:** The `**` operator performs exponentiation — `5 ** 2` means 5 raised to the power of 2 (5 × 5), which equals `25`. It is used for squaring sides when calculating area.
+
+5. **A customer buys 3 kg of rice at ₹55/kg and 1 kg of dal at ₹90/kg. What is the total bill?**  
+   a) `₹165`  
+   b) `₹255`  
+   c) `₹345`  
+   d) `₹90`  
+
+   **Answer:** b) `₹255`  
+
+   **Explanation:** Rice cost is `3 × 55 = 165`, dal cost is `1 × 90 = 90`, and adding both gives `165 + 90 = 255`.
