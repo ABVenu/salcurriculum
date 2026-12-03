@@ -2,18 +2,18 @@
 
 **Timing**
 
-- `1.1` — 50 mins
-- `2.1` — 50 mins (includes 5 mins break)
-- `3.1` — 50 mins
-- 50 + 50 + 50 = 150 mins
-- Core `.1` total — 2 hr 30 mins
-- Revision `1.2` — 5 mins
-- Revision `2.2` — 5 mins
-- Revision `3.2` — 5 mins
+- `1.1` — 45 mins
+- `2.1` — 45 mins (includes 5 mins break)
+- `3.1` — 45 mins
+- `1.2` — 5 mins
+- `2.2` — 5 mins
+- `3.2` — 5 mins
+- 45 + 45 + 45 + 5 + 5 + 5 = 150 mins
+- All including — 2 hr 30 mins
 
 ## Scene 1.1 — AI (core teaching)
 
-Duration: 50 mins
+Duration: 45 mins
 
 - **LO1:** Explain what artificial intelligence means, using examples such as a spam filter, face unlock, and a chatbot.
 - **LO2:** Explain how rule-based software differs from software that generates new text.
@@ -28,7 +28,7 @@ Quick revision of Scene 1.1, then in-class quiz.
 
 ## Scene 2.1 — LLMs and prompting (core teaching)
 
-Duration: 50 mins (includes 5 mins break)
+Duration: 45 mins (includes 5 mins break)
 
 - **LO1:** Explain what a large language model is, and how it builds a reply by predicting the next piece of text.
 - **LO2:** Explain what a prompt is, and how a clearer prompt names the job, the reader, and the length.
@@ -43,7 +43,7 @@ Quick revision of Scene 2.1, then in-class quiz.
 
 ## Scene 3.1 — Important LLM terms, with a practical demo (core teaching)
 
-Duration: 50 mins
+Duration: 45 mins
 
 - **LO1:** Explain a token, temperature, and hallucination in plain words.
 - **LO2:** Demonstrate the same prompt at a low temperature and a high temperature, and how the wording changes.
