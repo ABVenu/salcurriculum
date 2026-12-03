@@ -430,7 +430,7 @@ print(card.get("count"))  # 3
 - You can use both in one function when the call may send a changing mix of values and labels.
 - Built-in list, string, set, tuple, and dictionary tools save you from rewriting common loops.
 - String methods return new text. Many list methods change the list in place.
-- In upcoming lessons you will leave these container tools and look at how generative AI writes new text from a prompt.
+- In upcoming lessons you will combine loops, lists, and strings to solve typical logic-building problems, then look at how generative AI writes new text from a prompt.
 
 ---
 

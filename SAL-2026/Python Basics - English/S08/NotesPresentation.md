@@ -383,7 +383,7 @@ print(card.get("item"), card.get("status"), card.get("count"))
 - `*args` → tuple · `**kwargs` → dict
 - Built-ins save rewriting common loops
 - Strings → new text; many list methods → in-place
-- Upcoming: generative AI / prompts (theory)
+- Upcoming: problem-solving with loops, lists, and strings, then generative AI / prompts
 
 </div>
 

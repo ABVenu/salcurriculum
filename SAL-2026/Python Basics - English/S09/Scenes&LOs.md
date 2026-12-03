@@ -1,19 +1,13 @@
-Session Title: AI — Introduction to GenAI & LLMs
+Session Title: Problem Solving and Logic Building using Python
 
-Part 1: AI
-LO1: Explain what artificial intelligence means, using examples such as a spam filter, face unlock, and a chatbot.
-LO2: Explain how rule-based software differs from software that generates new text.
-LO3: Demonstrate the difference between a tool that only returns a label and a tool that writes new text.
-LO4: Implement a classification of everyday tools into traditional software, labelling AI, and generative AI.
+Part 1: Patterns, strings, and list walks
+LO1: Explain a problem-solving flow: read the input, plan the process, write the output, and dry-run the steps on paper.
+LO2: Demonstrate star and number pattern printing using nested loops.
+LO3: Demonstrate looping through a string to visit each character, count selected letters, and build a reversed string.
+LO4: Implement looping through a list to print items, total numbers, and keep only values that match a condition.
 
-Part 2: LLMs and prompting
-LO1: Explain what a large language model is, and how it builds a reply by predicting the next piece of text.
-LO2: Explain what a prompt is, and how a clearer prompt names the job, the reader, and the length.
-LO3: Demonstrate a vague prompt and a clearer prompt on the same task.
-LO4: Implement a clearer prompt for a short everyday task, such as a leave message or a simple explanation.
-
-Part 3: Important LLM terms, with a practical demo
-LO1: Explain a token, temperature, and hallucination in plain words.
-LO2: Demonstrate the same prompt at a low temperature and a high temperature, and how the wording changes.
-LO3: Demonstrate a model reply that hallucinates a number, name, or rule that was not in the prompt.
-LO4: Implement a check on the demo reply: keep the useful lines, and remove any claim that cannot be verified.
+Part 2: Linear scans and first occurrence
+LO1: Explain linear search as visiting items one by one until the first match, or until the list ends.
+LO2: Demonstrate finding the first occurrence of a value in a list, and returning its index or a not-found result.
+LO3: Demonstrate related scans: last occurrence, count of matches, and the largest value in a list.
+LO4: Implement a function that solves a medium scan problem, such as first occurrence, a palindrome check, or character frequency.

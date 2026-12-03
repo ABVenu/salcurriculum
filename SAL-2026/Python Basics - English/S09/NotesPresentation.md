@@ -99,9 +99,9 @@ pre code .si {
 .hljs-quote,
 span[class*="hljs-comment"],
 .token.comment,
-.token.prolog,
-.token.doctype,
-.token.cdata,
+pre code .token.prolog,
+pre code .token.doctype,
+pre code .token.cdata,
 .highlight .c,
 .highlight .c1,
 .highlight .cm,
@@ -143,9 +143,9 @@ span.edgeLabel,
 
 <div markdown="1" style="color: #0f172a; border-left: 5px solid #1e40af; background: linear-gradient(135deg, #f4f7fb 0%, #eef2f8 100%); padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
 
-# **AI — Introduction to GenAI & LLMs**
+# **Problem Solving and Logic Building using Python**
 
-Instructor notes. Brief points to teach from. Theory + activities — no Python coding today. Diagrams stay at original size.
+Instructor notes. Brief points to teach from. About two code snippets per concept. Mix tools from earlier lessons — no new syntax families.
 
 </div>
 
@@ -153,9 +153,9 @@ Instructor notes. Brief points to teach from. Theory + activities — no Python 
 
 ## **Quick Recap — Why This Lesson**
 
-- Already: lists, text, dictionaries — enough background for talking about language tools
-- Today is **concepts + checking**, not writing programs
-- **Part 1 — AI** · **Part 2 — LLMs & prompting** · **Part 3 — Token, temperature, hallucination + demo**
+- Already: variables, operators, conditionals, loops, break/continue, nested loops, lists, strings, sets, tuples, dicts, functions, args/kwargs, built-ins
+- Gap: students know tools separately; typical questions mix them
+- **Part 1 — patterns, string/list walks** · **Part 2 — linear scan, first occurrence, related medium problems**
 
 </div>
 
@@ -163,280 +163,275 @@ Instructor notes. Brief points to teach from. Theory + activities — no Python 
 
 ## **What You Will Learn**
 
-- AI with everyday examples · rule-based vs generative · label vs new text
-- What an LLM is · clearer prompts (job, reader, length)
-- Token · temperature · hallucination · check a demo reply before trusting it
+- Input → process → output + dry run
+- Star and number patterns with nested loops
+- Loop strings (count, reverse) and lists (sum, filter)
+- Linear search: first occurrence, last, count, largest, palindrome, frequency
 
 </div>
 
 <div markdown="1" style="color: #0f172a; border-left: 5px solid #be123c; background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
 
-## **Part 1 — AI**
+## **Part 1 — Patterns, Strings, and List Walks**
 
 </div>
 
 <div markdown="1" style="color: #0f172a; border-left: 5px solid #0d9488; background: #f0fdfa; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
 
-## **What Artificial Intelligence Is**
+## **Problem-Solving Flow**
 
-- **Official:** software that does tasks needing human-like judgement (learned patterns or designed steps)
-- **Simple:** computer does a “smart” job — spam, face unlock, draft a sentence
-- **Example:** next-word suggestion on a phone = small AI · plain calculator = not judging language
-
-| Tool | What it does | Kind |
-|------|----------------|------|
-| Spam filter | Spam or not | Labels |
-| Face unlock | Match a face | Recognises |
-| Chatbot paragraph | New sentences | Generates text |
-
-![Everyday AI tools — traditional calculator, labelling spam filter and face unlock, generative chatbot drafting text](https://s13n-curr-images-bucket.s3.ap-south-1.amazonaws.com/sal-2026/python-basics-english/s09/s09-01-ai-kinds.png?v=20261028)
-
-- Label ≠ new essay · Generated text was not a stored fixed sentence
-- **Doubt:** Is every app AI? No — fixed menus are ordinary software
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #b45309; background: #fffbeb; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **Rule-Based Versus Generative**
-
-| Question | Traditional | Generative |
-|----------|-------------|------------|
-| Who decides output? | Person via rules | Model continues likely text |
-| Same input again | Usually same planned result | Similar, not always identical |
-| Typical job | Calculate, store, look up | Draft, rewrite, explain |
-| When wrong | Missing rule / bad value | Smooth text can still be false |
-
- ![Rule-based software follows a written rule book — generative software continues text and needs a human check](https://s13n-curr-images-bucket.s3.ap-south-1.amazonaws.com/sal-2026/python-basics-english/s09/s09-02-rules-vs-generative.png?v=20261028)
-
-```mermaid
-flowchart TB
-    Start[A task you want done] --> Choice{Was every answer written as a rule?}
-    Choice -->|Yes| Rules[Traditional software follows those rules]
-    Rules --> Fixed[You get the planned result]
-    Choice -->|No| Gen[Generative AI produces new text]
-    Gen --> Check[You read the reply and check it]
-```
-
-- **UPI balance check** = traditional · **Draft a leave message** = generative
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #c2410c; background: #fff7ed; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **Label Versus New Text · Classify Tools**
-
-| You ask for | Labelling tool | Generative tool |
-|-------------|----------------|-----------------|
-| Is this review angry? | Yes / no | Not required |
-| Rewrite politely | Label not enough | New polite paragraph |
-| Three hostel rules in simple words | Yes/no cannot | Freshly worded lines |
-
-- Generative ≠ true · Two wordings can both be useful or wrong
-
-**Activity — label each: Traditional / Labelling AI / Generative AI**
-
-1. Calculator (add/subtract only) → Traditional  
-2. Spam filter → Labelling AI  
-3. Chat drafts polite complaint → Generative AI  
-4. Face unlock → Labelling / recognising AI  
-5. Fixed railway fare table → Traditional
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #be123c; background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **Part 2 — LLMs and Prompting**
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #047857; background: #ecfdf5; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **What an LLM Is · Next-Word Prediction**
-
-- **Official:** generative model trained on huge text; continues / reshapes language from what you type
-- **Simple:** text-prediction system that drafts a reply
-- **Example:** chat box that writes “explain GST in simple words” — shop window = product; engine = LLM
-
-| It is | It is not |
-|-------|-----------|
-| Continues text | A classmate who “knows” you |
-| Trained on lots of writing | Live copy of every website now |
-| Draft / explain / rephrase | Guaranteed facts |
-
-| Text so far | Likely next | Unlikely next |
-|-------------|-------------|----------------|
-| Good morning, | class / team | calculator |
-| The shop is | open / closed | photosynthesis |
-
-![LLM next-word prediction — text so far The shop is chooses among likely chips such as open closed or busy](https://s13n-curr-images-bucket.s3.ap-south-1.amazonaws.com/sal-2026/python-basics-english/s09/s09-03-llm-next-word.png?v=20261028)
-
-- Likely ≠ true today · Say the model **predicts text** — not a mind inside the computer
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #1d4ed8; background: #eff6ff; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **What a Prompt Is · Clearer Prompts**
-
-- **Official:** text you submit to steer what the model produces
-- **Simple:** your question / instruction / pasted notes · reply ≠ prompt
-- Clearer prompt names **job**, **reader**, **length**
-
-| Weak | Clearer | Why |
-|------|---------|-----|
-| Tell me about AI | Explain AI in five short lines for a beginner | Length + reader |
-| Write something | Polite two-line leave message for fever | Task + size |
-| Fix this | Rewrite so a teacher can read it: … | Exact text included |
-
-![Clearer prompts name the job, the reader, and the length so the model returns a more usable reply](https://s13n-curr-images-bucket.s3.ap-south-1.amazonaws.com/sal-2026/python-basics-english/s09/s09-04-clearer-prompt.png?v=20261028)
+- **Official:** read the task, choose data and steps, code, check against sample input
+- **Simple:** English question → plan → Python
+- **Example:** attendance sheet — start at the top until the first matching name
+- Four lines before typing: **Input · Process · Output · Dry run** (`n = 3` on paper)
+- Common doubt: dry run is not only for bugs — it catches extra rows before you code
 
 ```mermaid
 flowchart LR
-    Prompt[You write a prompt] --> Model[The model predicts the next pieces]
-    Model --> Text[A reply appears as text]
-    Text --> You[You check the reply before you use it]
+    Q[Read the question] --> I[Name the input]
+    I --> P[Plan the process]
+    P --> O[Write the output]
+    O --> D[Dry-run]
+    D --> C[Code and check]
 ```
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #a21caf; background: #faf5ff; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **Activity — Vague vs Clearer · Write One Prompt**
-
-**Vague:**
-
-```text
-Write a leave message.
-```
-
-**Clearer:**
-
-```text
-Write a polite two-line leave message for a student named Kabir who has fever on Monday. Do not invent extra awards or approvals.
-```
-
-- Reply A invents gold medal + principal approval → delete unsupported claims  
-- Reply B uses only name, reason, day → keep  
-
-**Rewrite this weak prompt** (job + reader + length):
-
-```text
-Tell me about databases.
-```
-
-**Acceptable clearer version:**
-
-```text
-Explain what a database is in four short lines for a beginner who has not studied computers.
-```
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #be123c; background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **Part 3 — Important LLM Terms, with a Practical Demo**
-
-</div>
-
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #0d9488; background: #f0fdfa; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
-
-## **Token · Temperature · Hallucination**
-
-![Tokens are small text pieces — The shop is open period split into chips the model reads and predicts](https://s13n-curr-images-bucket.s3.ap-south-1.amazonaws.com/sal-2026/python-basics-english/s09/s09-05-tokens.png?v=20261028)
-
-**Token** — small piece of text (word / part of word / number / comma) the model reads and predicts  
-- Example: `The shop is open.` → `The` / `shop` / `is` / `open` / `.`  
-- Not a password or a coin
-
-![Low versus high temperature changes wording style — always check replies and delete unsupported claims such as invented awards](https://s13n-curr-images-bucket.s3.ap-south-1.amazonaws.com/sal-2026/python-basics-english/s09/s09-06-temperature-hallucination.png?v=20261028)
-
-**Temperature** — how boldly the model picks among likely next pieces  
-| Setting | Behaviour | Better for |
-|---------|-----------|------------|
-| Low | More stable wording | Facts to check, formal notes |
-| High | More varied wording | Brainstorming, creative drafts |
-
-- Temperature ≠ guarantee of truth
-
-**Hallucination** — confident output that is invented / distorted / unsupported  
-- Example: exact bus fare ₹17 since 2019 with no notice you can open  
-- Numbers, dates, laws, quotes, awards not in the prompt → check or delete
 
 </div>
 
 <div markdown="1" style="color: #0f172a; border-left: 5px solid #b45309; background: #fffbeb; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
 
-## **Demo — Same Prompt, Two Temperatures**
+## **Pattern Printing**
 
-```text
-In one short paragraph, suggest a study plan for tomorrow evening for a beginner learning Python lists.
+- **Official:** nested loops — outer = row, inner = symbols on that row
+- Inner loop **length depends on row number**
+- Right triangle · inverted triangle · number triangle
+- Trap: `range(n)` for rows when they expect 4 rows starting at 1 → use `range(1, n + 1)`
+
+```python
+n = 4
+for row in range(1, n + 1):
+    line = ""
+    for star in range(row):
+        line = line + "*"
+    print(line)
 ```
 
-**Low-temperature style:**
-
-```text
-Spend 20 minutes revising list indexes, then 20 minutes writing three short list examples, then 10 minutes checking your answers against your notes.
+```python
+n = 4
+for row in range(1, n + 1):
+    line = ""
+    for num in range(1, row + 1):
+        line = line + str(num) + " "
+    print(line)
 ```
 
-**High-temperature style:**
-
-```text
-Turn your evening into a mini list carnival: race a shopping list against a marks list, invent silly snack names as list items, then reward yourself with a tiny reverse-loop puzzle before dinner.
-```
-
-- Both answer the job · low = steadier plan · high = more playful  
-- Neither should invent a fake exam date or score
+**Predict:** `range(n - row + 1)` stars with `n = 3` → `***` / `**` / `*`
 
 </div>
 
-<div markdown="1" style="color: #0f172a; border-left: 5px solid #c2410c; background: #fff7ed; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
+<div markdown="1" style="color: #0f172a; border-left: 5px solid #7c3aed; background: #f5f3ff; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
 
-## **Demo — Spot a Hallucination · Check Activity**
+## **Looping on Strings**
 
-**Given only:** Kabir · Pune · Monday · fever
+- Visit each character: `for ch in word`
+- Vowel count = running total + `ch in "aeiou"`
+- Reverse = walk from last index, or put each letter in front
+- Strings are not edited in place — **build** a new one
+- Uppercase vowels: `ch.lower()` first if needed
 
-**Model reply to check:**
-
-```text
-I, Kabir from Pune, request leave on Monday because of fever.
-I also won the 2022 state gold medal, my attendance is 99.4 percent,
-and the principal already approved this leave.
+```python
+word = "education"
+vowels = "aeiou"
+count = 0
+for ch in word:
+    if ch in vowels:
+        count = count + 1
+print(count)  # 5
 ```
 
-**Check:** keep first sentence · delete medal · delete attendance % · delete principal approval
-
-**Safe rewrite:**
-
-```text
-I, Kabir, request leave on Monday because I have fever.
-I study in Pune and will complete pending work after I return.
+```python
+word = "masai"
+reversed_text = ""
+i = len(word) - 1
+while i >= 0:
+    reversed_text = reversed_text + word[i]
+    i = i - 1
+print(reversed_text)  # iasam
 ```
 
-**Activity:** reply invents bus fare ₹17 since 2019 (not in prompt, no notice open)  
-1. Name failure → **hallucination**  
-2. Delete → fare + year claim  
-3. Keep → wording that still asks for timings if that was the real job
+</div>
+
+<div markdown="1" style="color: #0f172a; border-left: 5px solid #0369a1; background: #f0f9ff; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
+
+## **Looping on Lists**
+
+- `for item in snacks` when you only need the value
+- `for i in range(len(snacks))` when you need the **index**
+- Sum = running total; start `total = 0` **before** the loop
+- Filter evens into a **new** list with `% 2 == 0`
+
+```python
+marks = [70, 80, 90, 60]
+total = 0
+for score in marks:
+    total = total + score
+print(total)  # 300
+```
+
+```python
+numbers = [3, 8, 5, 12, 7, 4]
+evens = []
+for n in numbers:
+    if n % 2 == 0:
+        evens.append(n)
+print(evens)  # [8, 12, 4]
+```
+
+**Desk mix:** print `"hostel"` letter by letter; from `[2, 5, 8, 9]` print values `> 6`
+
+</div>
+
+<div markdown="1" style="color: #0f172a; border-left: 5px solid #be123c; background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
+
+## **Part 2 — Linear Scans and First Occurrence**
+
+</div>
+
+<div markdown="1" style="color: #0f172a; border-left: 5px solid #0d9488; background: #f0fdfa; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
+
+## **Linear Search and First Occurrence**
+
+- **Official:** check each element in order until the target is found or the list ends
+- **Simple:** start left, compare, stop on first match
+- **Example:** find Meera on an unsorted class list
+- First occurrence = **smallest index**; store `-1` for missing (`0` is a valid index)
+- Teach the **loop**, not only `list.index()`
+
+```mermaid
+flowchart TB
+    Start[Start at index 0] --> Check{Is this the target?}
+    Check -->|Yes| Found[Save the index and stop]
+    Check -->|No| Next{Any item left?}
+    Next -->|Yes| Start
+    Next -->|No| Missing[Report not found]
+```
+
+```python
+def first_occurrence(items, target):
+    i = 0
+    while i < len(items):
+        if items[i] == target:
+            return i
+        i = i + 1
+    return -1
+
+marks = [70, 80, 90, 80]
+print(first_occurrence(marks, 80))  # 1
+print(first_occurrence(marks, 50))  # -1
+```
+
+```python
+def first_char_index(text, ch):
+    i = 0
+    while i < len(text):
+        if text[i] == ch:
+            return i
+        i = i + 1
+    return -1
+
+print(first_char_index("masai", "a"))  # 1
+```
+
+</div>
+
+<div markdown="1" style="color: #0f172a; border-left: 5px solid #b45309; background: #fffbeb; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
+
+## **Last Occurrence, Count, Largest**
+
+- Last occurrence: **no break** — keep overwriting the index
+- Count: running total over the **full** list
+- Largest: `best = numbers[0]` — not `0` (negatives)
+- Second largest: remember **two** values
+
+| Job | Stop early? | Store |
+|-----|-------------|-------|
+| First occurrence | Yes | One index |
+| Last occurrence | No | Updating index |
+| Count | No | Total |
+| Largest | No | Best so far |
+
+```python
+def last_occurrence(items, target):
+    found_at = -1
+    i = 0
+    while i < len(items):
+        if items[i] == target:
+            found_at = i
+        i = i + 1
+    return found_at
+
+print(last_occurrence([70, 80, 90, 80], 80))  # 3
+```
+
+```python
+def largest(numbers):
+    best = numbers[0]
+    i = 1
+    while i < len(numbers):
+        if numbers[i] > best:
+            best = numbers[i]
+        i = i + 1
+    return best
+
+print(largest([40, 90, 70, 85]))  # 90
+```
+
+</div>
+
+<div markdown="1" style="color: #0f172a; border-left: 5px solid #7c3aed; background: #f5f3ff; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
+
+## **Palindrome and Frequency**
+
+- Palindrome: reverse with a loop, then compare · or two indexes moving in
+- Frequency: dictionary as a tally card — one running total **per letter**
+
+```python
+def is_palindrome(word):
+    reversed_text = ""
+    i = len(word) - 1
+    while i >= 0:
+        reversed_text = reversed_text + word[i]
+        i = i - 1
+    return reversed_text == word
+
+print(is_palindrome("level"))  # True
+print(is_palindrome("masai"))  # False
+```
+
+```python
+def letter_count(word):
+    freq = {}
+    for ch in word:
+        if ch in freq:
+            freq[ch] = freq[ch] + 1
+        else:
+            freq[ch] = 1
+    return freq
+
+print(letter_count("masai"))  # a appears twice
+```
+
+**Predict:** `[5, 7, 5, 9, 5]` first `5` with `break` → `0`. Without `break` → `4`.
 
 </div>
 
 <div markdown="1" style="color: #0f172a; border-left: 5px solid #0f766e; background: #f0fdfa; padding: 14px 18px; margin: 18px 0; border-radius: 0 10px 10px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04);">
 
-## **Words People Mix Up · Takeaways**
+## **Key Takeaways**
 
-| People say | Precise meaning here | Not the same as |
-|------------|----------------------|-----------------|
-| AI | Judgement-like software | Only chatbots |
-| Generative AI | Creates new content | A spam label |
-| LLM | Text model behind a writing tool | The whole phone app |
-| Prompt | What you type in | The reply |
-| Token | Small piece of text | Password / fee |
-| Temperature | How bold next-word choices are | Guarantee of truth |
-| Hallucination | False confident claim | Grammar mistake only |
-
-- Traditional = rules · Generative = new text · LLM = text engine  
-- Clearer prompt = job + reader + length · reply still needs a human check  
-- Use to draft and explain · check numbers, names, rules yourself
+- Plan: input → process → output, then dry-run a tiny example
+- Nested loops print patterns; string/list walks share the same visit-and-update idea
+- First occurrence = linear search + stop at first match (`-1` if missing)
+- Last / count / largest / palindrome / frequency = same scan, different stored answer
+- Upcoming: generative AI and prompts (theory)
 
 </div>
-
